@@ -8,6 +8,7 @@ import urllib.request
 OWNER = "soufazri-wq"
 NAMES = {
     "salati-kids": "صلاتي",
+    "certificate-maker": "صانع الشهادات",
     "prayer-times": "مواقيت الصلاة",
     "mushaf-hifz": "المصحف الشريف + اختبار الحفظ",
     "mushaf-warsh-android": "المصحف الشريف — رواية ورش",
