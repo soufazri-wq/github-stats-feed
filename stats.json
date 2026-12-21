@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797875973932,
+  "generatedAt": 1797876817535,
   "owner": "soufazri-wq",
-  "grandTotal": 296,
+  "grandTotal": 300,
   "repos": [
     {
       "slug": "mushaf-android",
@@ -210,14 +210,14 @@
     },
     {
       "slug": "certificate-maker",
-      "name": "certificate-maker",
-      "total": 0,
+      "name": "صانع الشهادات",
+      "total": 4,
       "latestTag": "v2.3",
-      "latestCount": 0,
+      "latestCount": 4,
       "releases": [
         {
           "tag": "v2.3",
-          "downloads": 0
+          "downloads": 4
         }
       ]
     }
