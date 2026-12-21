@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1797876817535,
+  "generatedAt": 1797877148957,
   "owner": "soufazri-wq",
-  "grandTotal": 300,
+  "grandTotal": 305,
   "repos": [
     {
       "slug": "mushaf-android",
       "name": "المصحف الشريف — رواية حفص",
-      "total": 96,
+      "total": 97,
       "latestTag": "v1.1.2",
-      "latestCount": 10,
+      "latestCount": 11,
       "releases": [
         {
           "tag": "v1.1.2",
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v1.1.1",
@@ -67,13 +67,13 @@
     {
       "slug": "mushaf-warsh-android",
       "name": "المصحف الشريف — رواية ورش",
-      "total": 81,
+      "total": 82,
       "latestTag": "v1.1.8",
-      "latestCount": 9,
+      "latestCount": 10,
       "releases": [
         {
           "tag": "v1.1.8",
-          "downloads": 9
+          "downloads": 10
         },
         {
           "tag": "v1.1.7",
@@ -116,13 +116,13 @@
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 76,
+      "total": 77,
       "latestTag": "v1.25",
-      "latestCount": 6,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v1.25",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v1.24",
@@ -173,13 +173,13 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 30,
+      "total": 31,
       "latestTag": "v1.1.8-hifz22",
-      "latestCount": 11,
+      "latestCount": 12,
       "releases": [
         {
           "tag": "v1.1.8-hifz22",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v1.1.8-hifz21",
@@ -198,13 +198,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 13,
+      "total": 14,
       "latestTag": "v2.4",
-      "latestCount": 13,
+      "latestCount": 14,
       "releases": [
         {
           "tag": "v2.4",
-          "downloads": 13
+          "downloads": 14
         }
       ]
     },
