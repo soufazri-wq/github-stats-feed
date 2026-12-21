@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797879265098,
+  "generatedAt": 1797882190754,
   "owner": "soufazri-wq",
-  "grandTotal": 309,
+  "grandTotal": 310,
   "repos": [
     {
       "slug": "mushaf-android",
@@ -116,13 +116,13 @@
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 77,
+      "total": 78,
       "latestTag": "v1.25",
-      "latestCount": 7,
+      "latestCount": 8,
       "releases": [
         {
           "tag": "v1.25",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v1.24",
