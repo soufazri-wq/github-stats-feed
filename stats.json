@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797877148957,
+  "generatedAt": 1797879265098,
   "owner": "soufazri-wq",
-  "grandTotal": 305,
+  "grandTotal": 309,
   "repos": [
     {
       "slug": "mushaf-android",
@@ -173,13 +173,13 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 31,
+      "total": 32,
       "latestTag": "v1.1.8-hifz22",
-      "latestCount": 12,
+      "latestCount": 13,
       "releases": [
         {
           "tag": "v1.1.8-hifz22",
-          "downloads": 12
+          "downloads": 13
         },
         {
           "tag": "v1.1.8-hifz21",
@@ -198,26 +198,26 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 14,
+      "total": 16,
       "latestTag": "v2.4",
-      "latestCount": 14,
+      "latestCount": 16,
       "releases": [
         {
           "tag": "v2.4",
-          "downloads": 14
+          "downloads": 16
         }
       ]
     },
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 4,
+      "total": 5,
       "latestTag": "v2.3",
-      "latestCount": 4,
+      "latestCount": 5,
       "releases": [
         {
           "tag": "v2.3",
-          "downloads": 4
+          "downloads": 5
         }
       ]
     }
