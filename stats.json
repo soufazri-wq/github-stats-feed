@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797882190754,
+  "generatedAt": 1797888151157,
   "owner": "soufazri-wq",
-  "grandTotal": 310,
+  "grandTotal": 311,
   "repos": [
     {
       "slug": "mushaf-android",
@@ -198,13 +198,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 16,
+      "total": 17,
       "latestTag": "v2.4",
-      "latestCount": 16,
+      "latestCount": 17,
       "releases": [
         {
           "tag": "v2.4",
-          "downloads": 16
+          "downloads": 17
         }
       ]
     },
