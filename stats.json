@@ -1,0 +1,212 @@
+{
+  "generatedAt": 1797867449748,
+  "owner": "soufazri-wq",
+  "grandTotal": 293,
+  "repos": [
+    {
+      "slug": "mushaf-android",
+      "name": "المصحف الشريف — رواية حفص",
+      "total": 96,
+      "latestTag": "v1.1.2",
+      "latestCount": 10,
+      "releases": [
+        {
+          "tag": "v1.1.2",
+          "downloads": 10
+        },
+        {
+          "tag": "v1.1.1",
+          "downloads": 1
+        },
+        {
+          "tag": "v1.1.0",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.0.9",
+          "downloads": 17
+        },
+        {
+          "tag": "v1.0.8",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.0.7",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.0.6",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.0.5",
+          "downloads": 22
+        },
+        {
+          "tag": "v1.0.4",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.0.3",
+          "downloads": 9
+        },
+        {
+          "tag": "v1.0.2",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.0.1",
+          "downloads": 8
+        },
+        {
+          "tag": "v1.0.0",
+          "downloads": 7
+        }
+      ]
+    },
+    {
+      "slug": "mushaf-warsh-android",
+      "name": "المصحف الشريف — رواية ورش",
+      "total": 81,
+      "latestTag": "v1.1.8",
+      "latestCount": 9,
+      "releases": [
+        {
+          "tag": "v1.1.8",
+          "downloads": 9
+        },
+        {
+          "tag": "v1.1.7",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.1.6",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.0.7",
+          "downloads": 21
+        },
+        {
+          "tag": "v1.0.6",
+          "downloads": 6
+        },
+        {
+          "tag": "v1.0.5",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.0.4",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.0.3",
+          "downloads": 23
+        },
+        {
+          "tag": "v1.0.2",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.0.1",
+          "downloads": 5
+        }
+      ]
+    },
+    {
+      "slug": "prayer-times",
+      "name": "مواقيت الصلاة",
+      "total": 74,
+      "latestTag": "v1.25",
+      "latestCount": 4,
+      "releases": [
+        {
+          "tag": "v1.25",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.24",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.21",
+          "downloads": 17
+        },
+        {
+          "tag": "v1.20",
+          "downloads": 8
+        },
+        {
+          "tag": "v1.12",
+          "downloads": 6
+        },
+        {
+          "tag": "v1.11",
+          "downloads": 24
+        },
+        {
+          "tag": "v1.10",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.9",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.8",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.7",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.6",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.5",
+          "downloads": 2
+        }
+      ]
+    },
+    {
+      "slug": "mushaf-hifz",
+      "name": "المصحف الشريف + اختبار الحفظ",
+      "total": 30,
+      "latestTag": "v1.1.8-hifz22",
+      "latestCount": 11,
+      "releases": [
+        {
+          "tag": "v1.1.8-hifz22",
+          "downloads": 11
+        },
+        {
+          "tag": "v1.1.8-hifz21",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.1.8-hifz20",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.1.8-hifz19",
+          "downloads": 13
+        }
+      ]
+    },
+    {
+      "slug": "salati-kids",
+      "name": "صلاتي",
+      "total": 12,
+      "latestTag": "v2.4",
+      "latestCount": 12,
+      "releases": [
+        {
+          "tag": "v2.4",
+          "downloads": 12
+        }
+      ]
+    }
+  ]
+}
