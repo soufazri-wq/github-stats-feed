@@ -69,6 +69,18 @@ def main():
         "grandTotal": sum(item["total"] for item in output_repos),
         "repos": output_repos,
     }
+    # Keep the old timestamp when nothing changed, so the workflow's
+    # `git diff` check sees no change and does not commit every 5 minutes.
+    try:
+        with open("stats.json", encoding="utf-8") as handle:
+            previous = json.load(handle)
+        if (previous.get("owner") == stats["owner"]
+                and previous.get("grandTotal") == stats["grandTotal"]
+                and previous.get("repos") == stats["repos"]
+                and isinstance(previous.get("generatedAt"), int)):
+            stats["generatedAt"] = previous["generatedAt"]
+    except (OSError, ValueError):
+        pass
     with open("stats.json", "w", encoding="utf-8") as handle:
         json.dump(stats, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
