@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797903188779,
+  "generatedAt": 1797924793833,
   "owner": "soufazri-wq",
-  "grandTotal": 313,
+  "grandTotal": 327,
   "repos": [
     {
       "slug": "mushaf-android",
@@ -65,6 +65,63 @@
       ]
     },
     {
+      "slug": "prayer-times",
+      "name": "مواقيت الصلاة",
+      "total": 84,
+      "latestTag": "v1.25",
+      "latestCount": 14,
+      "releases": [
+        {
+          "tag": "v1.25",
+          "downloads": 14
+        },
+        {
+          "tag": "v1.24",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.21",
+          "downloads": 17
+        },
+        {
+          "tag": "v1.20",
+          "downloads": 8
+        },
+        {
+          "tag": "v1.12",
+          "downloads": 6
+        },
+        {
+          "tag": "v1.11",
+          "downloads": 24
+        },
+        {
+          "tag": "v1.10",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.9",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.8",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.7",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.6",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.5",
+          "downloads": 2
+        }
+      ]
+    },
+    {
       "slug": "mushaf-warsh-android",
       "name": "المصحف الشريف — رواية ورش",
       "total": 82,
@@ -114,72 +171,15 @@
       ]
     },
     {
-      "slug": "prayer-times",
-      "name": "مواقيت الصلاة",
-      "total": 80,
-      "latestTag": "v1.25",
-      "latestCount": 10,
-      "releases": [
-        {
-          "tag": "v1.25",
-          "downloads": 10
-        },
-        {
-          "tag": "v1.24",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.21",
-          "downloads": 17
-        },
-        {
-          "tag": "v1.20",
-          "downloads": 8
-        },
-        {
-          "tag": "v1.12",
-          "downloads": 6
-        },
-        {
-          "tag": "v1.11",
-          "downloads": 24
-        },
-        {
-          "tag": "v1.10",
-          "downloads": 3
-        },
-        {
-          "tag": "v1.9",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.8",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.7",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.6",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.5",
-          "downloads": 2
-        }
-      ]
-    },
-    {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 32,
+      "total": 36,
       "latestTag": "v1.1.8-hifz22",
-      "latestCount": 13,
+      "latestCount": 17,
       "releases": [
         {
           "tag": "v1.1.8-hifz22",
-          "downloads": 13
+          "downloads": 17
         },
         {
           "tag": "v1.1.8-hifz21",
@@ -198,26 +198,26 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 17,
+      "total": 21,
       "latestTag": "v2.4",
-      "latestCount": 17,
+      "latestCount": 21,
       "releases": [
         {
           "tag": "v2.4",
-          "downloads": 17
+          "downloads": 21
         }
       ]
     },
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 5,
+      "total": 7,
       "latestTag": "v2.3",
-      "latestCount": 5,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v2.3",
-          "downloads": 5
+          "downloads": 7
         }
       ]
     }
