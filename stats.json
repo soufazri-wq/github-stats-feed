@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797975552087,
+  "generatedAt": 1797975857557,
   "owner": "soufazri-wq",
-  "grandTotal": 360,
+  "grandTotal": 362,
   "repos": [
     {
       "slug": "prayer-times",
@@ -230,7 +230,7 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 26,
+      "total": 27,
       "latestTag": "v2.6",
       "latestCount": 0,
       "releases": [
@@ -240,7 +240,7 @@
         },
         {
           "tag": "v2.5",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "v2.4",
@@ -251,7 +251,7 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 10,
+      "total": 11,
       "latestTag": "v2.5",
       "latestCount": 0,
       "releases": [
@@ -261,11 +261,24 @@
         },
         {
           "tag": "v2.4",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v2.3",
           "downloads": 7
+        }
+      ]
+    },
+    {
+      "slug": "mosque-prayer-times-tv",
+      "name": "mosque-prayer-times-tv",
+      "total": 0,
+      "latestTag": "v3.7",
+      "latestCount": 0,
+      "releases": [
+        {
+          "tag": "v3.7",
+          "downloads": 0
         }
       ]
     }
