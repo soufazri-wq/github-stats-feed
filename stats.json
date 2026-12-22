@@ -1,79 +1,18 @@
 {
-  "generatedAt": 1797960201040,
+  "generatedAt": 1797961025256,
   "owner": "soufazri-wq",
-  "grandTotal": 345,
+  "grandTotal": 346,
   "repos": [
-    {
-      "slug": "mushaf-android",
-      "name": "المصحف الشريف — رواية حفص",
-      "total": 97,
-      "latestTag": "v1.1.2",
-      "latestCount": 11,
-      "releases": [
-        {
-          "tag": "v1.1.2",
-          "downloads": 11
-        },
-        {
-          "tag": "v1.1.1",
-          "downloads": 1
-        },
-        {
-          "tag": "v1.1.0",
-          "downloads": 3
-        },
-        {
-          "tag": "v1.0.9",
-          "downloads": 17
-        },
-        {
-          "tag": "v1.0.8",
-          "downloads": 3
-        },
-        {
-          "tag": "v1.0.7",
-          "downloads": 5
-        },
-        {
-          "tag": "v1.0.6",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.0.5",
-          "downloads": 22
-        },
-        {
-          "tag": "v1.0.4",
-          "downloads": 4
-        },
-        {
-          "tag": "v1.0.3",
-          "downloads": 9
-        },
-        {
-          "tag": "v1.0.2",
-          "downloads": 5
-        },
-        {
-          "tag": "v1.0.1",
-          "downloads": 8
-        },
-        {
-          "tag": "v1.0.0",
-          "downloads": 7
-        }
-      ]
-    },
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 97,
+      "total": 98,
       "latestTag": "v1.29",
-      "latestCount": 3,
+      "latestCount": 4,
       "releases": [
         {
           "tag": "v1.29",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v1.28",
@@ -134,6 +73,67 @@
         {
           "tag": "v1.5",
           "downloads": 2
+        }
+      ]
+    },
+    {
+      "slug": "mushaf-android",
+      "name": "المصحف الشريف — رواية حفص",
+      "total": 97,
+      "latestTag": "v1.1.2",
+      "latestCount": 11,
+      "releases": [
+        {
+          "tag": "v1.1.2",
+          "downloads": 11
+        },
+        {
+          "tag": "v1.1.1",
+          "downloads": 1
+        },
+        {
+          "tag": "v1.1.0",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.0.9",
+          "downloads": 17
+        },
+        {
+          "tag": "v1.0.8",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.0.7",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.0.6",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.0.5",
+          "downloads": 22
+        },
+        {
+          "tag": "v1.0.4",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.0.3",
+          "downloads": 9
+        },
+        {
+          "tag": "v1.0.2",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.0.1",
+          "downloads": 8
+        },
+        {
+          "tag": "v1.0.0",
+          "downloads": 7
         }
       ]
     },
