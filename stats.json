@@ -1,15 +1,19 @@
 {
-  "generatedAt": 1797967727577,
+  "generatedAt": 1797975251437,
   "owner": "soufazri-wq",
-  "grandTotal": 351,
+  "grandTotal": 355,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 103,
-      "latestTag": "v1.29",
-      "latestCount": 9,
+      "total": 105,
+      "latestTag": "v1.30",
+      "latestCount": 2,
       "releases": [
+        {
+          "tag": "v1.30",
+          "downloads": 2
+        },
         {
           "tag": "v1.29",
           "downloads": 9
@@ -189,10 +193,14 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 38,
-      "latestTag": "v1.1.8-hifz22",
-      "latestCount": 19,
+      "total": 40,
+      "latestTag": "v1.1.8-hifz23",
+      "latestCount": 2,
       "releases": [
+        {
+          "tag": "v1.1.8-hifz23",
+          "downloads": 2
+        },
         {
           "tag": "v1.1.8-hifz22",
           "downloads": 19
@@ -215,9 +223,17 @@
       "slug": "salati-kids",
       "name": "صلاتي",
       "total": 24,
-      "latestTag": "v2.4",
-      "latestCount": 24,
+      "latestTag": "v2.6",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v2.6",
+          "downloads": 0
+        },
+        {
+          "tag": "v2.5",
+          "downloads": 0
+        },
         {
           "tag": "v2.4",
           "downloads": 24
@@ -228,9 +244,13 @@
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
       "total": 7,
-      "latestTag": "v2.3",
-      "latestCount": 7,
+      "latestTag": "v2.4",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v2.4",
+          "downloads": 0
+        },
         {
           "tag": "v2.3",
           "downloads": 7
