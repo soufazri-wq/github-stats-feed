@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797976853987,
+  "generatedAt": 1797977346602,
   "owner": "soufazri-wq",
-  "grandTotal": 376,
+  "grandTotal": 378,
   "repos": [
     {
       "slug": "prayer-times",
@@ -230,13 +230,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 29,
+      "total": 30,
       "latestTag": "v2.6",
-      "latestCount": 2,
+      "latestCount": 3,
       "releases": [
         {
           "tag": "v2.6",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "v2.5",
@@ -251,13 +251,13 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 13,
+      "total": 14,
       "latestTag": "v2.5",
-      "latestCount": 2,
+      "latestCount": 3,
       "releases": [
         {
           "tag": "v2.5",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "v2.4",
