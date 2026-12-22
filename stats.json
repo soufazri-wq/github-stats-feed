@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797976352143,
+  "generatedAt": 1797976452764,
   "owner": "soufazri-wq",
-  "grandTotal": 369,
+  "grandTotal": 373,
   "repos": [
     {
       "slug": "prayer-times",
@@ -230,13 +230,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 28,
+      "total": 29,
       "latestTag": "v2.6",
-      "latestCount": 1,
+      "latestCount": 2,
       "releases": [
         {
           "tag": "v2.6",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "tag": "v2.5",
@@ -272,13 +272,13 @@
     {
       "slug": "mosque-prayer-times-tv",
       "name": "mosque-prayer-times-tv",
-      "total": 0,
+      "total": 3,
       "latestTag": "v3.7",
-      "latestCount": 0,
+      "latestCount": 3,
       "releases": [
         {
           "tag": "v3.7",
-          "downloads": 0
+          "downloads": 3
         }
       ]
     }
