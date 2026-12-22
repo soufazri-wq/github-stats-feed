@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1797976452764,
+  "generatedAt": 1797976749725,
   "owner": "soufazri-wq",
-  "grandTotal": 373,
+  "grandTotal": 374,
   "repos": [
     {
       "slug": "prayer-times",
@@ -251,13 +251,13 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 12,
+      "total": 13,
       "latestTag": "v2.5",
-      "latestCount": 1,
+      "latestCount": 2,
       "releases": [
         {
           "tag": "v2.5",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "tag": "v2.4",
