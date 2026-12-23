@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798027862458,
+  "generatedAt": 1798028462320,
   "owner": "soufazri-wq",
-  "grandTotal": 399,
+  "grandTotal": 400,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 112,
+      "total": 113,
       "latestTag": "v1.31",
-      "latestCount": 7,
+      "latestCount": 8,
       "releases": [
         {
           "tag": "v1.31",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v1.30",
