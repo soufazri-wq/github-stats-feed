@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798055682022,
+  "generatedAt": 1798111391438,
   "owner": "soufazri-wq",
-  "grandTotal": 434,
+  "grandTotal": 463,
   "repos": [
     {
       "slug": "prayer-times",
@@ -197,13 +197,13 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 62,
+      "total": 68,
       "latestTag": "v1.2.0",
-      "latestCount": 17,
+      "latestCount": 23,
       "releases": [
         {
           "tag": "v1.2.0",
-          "downloads": 17
+          "downloads": 23
         },
         {
           "tag": "v1.1.8-hifz24",
@@ -232,33 +232,36 @@
       ]
     },
     {
-      "slug": "salati-kids",
-      "name": "صلاتي",
-      "total": 31,
-      "latestTag": "v2.6",
-      "latestCount": 4,
+      "slug": "mosque-prayer-times-tv",
+      "name": "مواقيت المسجد",
+      "total": 51,
+      "latestTag": "v3.17",
+      "latestCount": 5,
       "releases": [
         {
-          "tag": "v2.6",
-          "downloads": 4
+          "tag": "v3.17",
+          "downloads": 5
         },
         {
-          "tag": "v2.5",
+          "tag": "v3.16",
           "downloads": 3
         },
         {
-          "tag": "v2.4",
-          "downloads": 24
-        }
-      ]
-    },
-    {
-      "slug": "mosque-prayer-times-tv",
-      "name": "mosque-prayer-times-tv",
-      "total": 30,
-      "latestTag": "v3.11",
-      "latestCount": 7,
-      "releases": [
+          "tag": "v3.15",
+          "downloads": 3
+        },
+        {
+          "tag": "v3.14",
+          "downloads": 4
+        },
+        {
+          "tag": "v3.13",
+          "downloads": 3
+        },
+        {
+          "tag": "v3.12",
+          "downloads": 3
+        },
         {
           "tag": "v3.11",
           "downloads": 7
@@ -282,15 +285,36 @@
       ]
     },
     {
-      "slug": "certificate-maker",
-      "name": "صانع الشهادات",
-      "total": 14,
-      "latestTag": "v2.5",
-      "latestCount": 3,
+      "slug": "salati-kids",
+      "name": "صلاتي",
+      "total": 32,
+      "latestTag": "v2.6",
+      "latestCount": 5,
       "releases": [
+        {
+          "tag": "v2.6",
+          "downloads": 5
+        },
         {
           "tag": "v2.5",
           "downloads": 3
+        },
+        {
+          "tag": "v2.4",
+          "downloads": 24
+        }
+      ]
+    },
+    {
+      "slug": "certificate-maker",
+      "name": "صانع الشهادات",
+      "total": 15,
+      "latestTag": "v2.5",
+      "latestCount": 4,
+      "releases": [
+        {
+          "tag": "v2.5",
+          "downloads": 4
         },
         {
           "tag": "v2.4",
