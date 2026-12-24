@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798146454455,
+  "generatedAt": 1798146690054,
   "owner": "soufazri-wq",
-  "grandTotal": 477,
+  "grandTotal": 481,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 120,
+      "total": 121,
       "latestTag": "v1.32",
-      "latestCount": 0,
+      "latestCount": 1,
       "releases": [
         {
           "tag": "v1.32",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "v1.31",
@@ -242,13 +242,13 @@
     {
       "slug": "mosque-prayer-times-tv",
       "name": "مواقيت المسجد",
-      "total": 51,
+      "total": 53,
       "latestTag": "v3.18",
-      "latestCount": 0,
+      "latestCount": 2,
       "releases": [
         {
           "tag": "v3.18",
-          "downloads": 0
+          "downloads": 2
         },
         {
           "tag": "v3.17",
@@ -324,13 +324,13 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 16,
+      "total": 17,
       "latestTag": "v2.6",
-      "latestCount": 0,
+      "latestCount": 1,
       "releases": [
         {
           "tag": "v2.6",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "v2.5",
