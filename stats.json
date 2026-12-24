@@ -1,15 +1,19 @@
 {
-  "generatedAt": 1798145249880,
+  "generatedAt": 1798146152919,
   "owner": "soufazri-wq",
-  "grandTotal": 466,
+  "grandTotal": 471,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
       "total": 120,
-      "latestTag": "v1.31",
-      "latestCount": 15,
+      "latestTag": "v1.32",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v1.32",
+          "downloads": 0
+        },
         {
           "tag": "v1.31",
           "downloads": 15
@@ -197,13 +201,17 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 68,
-      "latestTag": "v1.2.0",
-      "latestCount": 23,
+      "total": 72,
+      "latestTag": "v1.2.1",
+      "latestCount": 0,
       "releases": [
         {
+          "tag": "v1.2.1",
+          "downloads": 0
+        },
+        {
           "tag": "v1.2.0",
-          "downloads": 23
+          "downloads": 27
         },
         {
           "tag": "v1.1.8-hifz24",
@@ -235,9 +243,13 @@
       "slug": "mosque-prayer-times-tv",
       "name": "مواقيت المسجد",
       "total": 51,
-      "latestTag": "v3.17",
-      "latestCount": 5,
+      "latestTag": "v3.18",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v3.18",
+          "downloads": 0
+        },
         {
           "tag": "v3.17",
           "downloads": 5
@@ -288,9 +300,13 @@
       "slug": "salati-kids",
       "name": "صلاتي",
       "total": 32,
-      "latestTag": "v2.6",
-      "latestCount": 5,
+      "latestTag": "v2.7",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v2.7",
+          "downloads": 0
+        },
         {
           "tag": "v2.6",
           "downloads": 5
@@ -308,13 +324,17 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 15,
-      "latestTag": "v2.5",
-      "latestCount": 4,
+      "total": 16,
+      "latestTag": "v2.6",
+      "latestCount": 0,
       "releases": [
         {
+          "tag": "v2.6",
+          "downloads": 0
+        },
+        {
           "tag": "v2.5",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v2.4",
