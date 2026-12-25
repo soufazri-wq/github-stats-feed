@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798213227864,
+  "generatedAt": 1798213524830,
   "owner": "soufazri-wq",
-  "grandTotal": 496,
+  "grandTotal": 499,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 124,
+      "total": 125,
       "latestTag": "v1.32",
-      "latestCount": 4,
+      "latestCount": 5,
       "releases": [
         {
           "tag": "v1.32",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v1.31",
@@ -201,7 +201,7 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 79,
+      "total": 80,
       "latestTag": "v1.2.1",
       "latestCount": 7,
       "releases": [
@@ -211,7 +211,7 @@
         },
         {
           "tag": "v1.2.0",
-          "downloads": 27
+          "downloads": 28
         },
         {
           "tag": "v1.1.8-hifz24",
@@ -299,13 +299,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 37,
+      "total": 38,
       "latestTag": "v2.7",
-      "latestCount": 5,
+      "latestCount": 6,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "tag": "v2.6",
