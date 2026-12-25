@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798201950271,
+  "generatedAt": 1798212573985,
   "owner": "soufazri-wq",
-  "grandTotal": 491,
+  "grandTotal": 492,
   "repos": [
     {
       "slug": "prayer-times",
@@ -152,13 +152,13 @@
     {
       "slug": "mushaf-warsh-android",
       "name": "المصحف الشريف — رواية ورش",
-      "total": 82,
+      "total": 83,
       "latestTag": "v1.1.8",
-      "latestCount": 10,
+      "latestCount": 11,
       "releases": [
         {
           "tag": "v1.1.8",
-          "downloads": 10
+          "downloads": 11
         },
         {
           "tag": "v1.1.7",
