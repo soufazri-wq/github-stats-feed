@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798213651159,
+  "generatedAt": 1798215286741,
   "owner": "soufazri-wq",
-  "grandTotal": 502,
+  "grandTotal": 504,
   "repos": [
     {
       "slug": "prayer-times",
@@ -91,13 +91,13 @@
     {
       "slug": "mushaf-android",
       "name": "المصحف الشريف — رواية حفص",
-      "total": 100,
+      "total": 101,
       "latestTag": "v1.1.2",
-      "latestCount": 14,
+      "latestCount": 15,
       "releases": [
         {
           "tag": "v1.1.2",
-          "downloads": 14
+          "downloads": 15
         },
         {
           "tag": "v1.1.1",
@@ -299,13 +299,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 38,
+      "total": 39,
       "latestTag": "v2.7",
-      "latestCount": 6,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v2.6",
