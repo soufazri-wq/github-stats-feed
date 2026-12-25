@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798212573985,
+  "generatedAt": 1798213227864,
   "owner": "soufazri-wq",
-  "grandTotal": 492,
+  "grandTotal": 496,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 123,
+      "total": 124,
       "latestTag": "v1.32",
-      "latestCount": 3,
+      "latestCount": 4,
       "releases": [
         {
           "tag": "v1.32",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v1.31",
@@ -152,13 +152,13 @@
     {
       "slug": "mushaf-warsh-android",
       "name": "المصحف الشريف — رواية ورش",
-      "total": 83,
+      "total": 84,
       "latestTag": "v1.1.8",
-      "latestCount": 11,
+      "latestCount": 12,
       "releases": [
         {
           "tag": "v1.1.8",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v1.1.7",
@@ -201,13 +201,13 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 77,
+      "total": 79,
       "latestTag": "v1.2.1",
-      "latestCount": 5,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v1.2.1",
-          "downloads": 5
+          "downloads": 7
         },
         {
           "tag": "v1.2.0",
