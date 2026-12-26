@@ -9,10 +9,12 @@ OWNER = "soufazri-wq"
 NAMES = {
     "salati-kids": "صلاتي",
     "certificate-maker": "صانع الشهادات",
+    "maktabati-islamiya": "مكتبتي الإسلامية",
     "prayer-times": "مواقيت الصلاة",
     "mushaf-hifz": "المصحف الشريف + اختبار الحفظ",
     "mushaf-warsh-android": "المصحف الشريف — رواية ورش",
     "mushaf-android": "المصحف الشريف — رواية حفص",
+    "mosque-prayer-times-tv": "مواقيت المسجد",
 }
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
