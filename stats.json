@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798347101909,
+  "generatedAt": 1798348357274,
   "owner": "soufazri-wq",
-  "grandTotal": 548,
+  "grandTotal": 549,
   "repos": [
     {
       "slug": "prayer-times",
@@ -332,13 +332,13 @@
     {
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
-      "total": 30,
+      "total": 31,
       "latestTag": "v1.14",
-      "latestCount": 1,
+      "latestCount": 2,
       "releases": [
         {
           "tag": "v1.14",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "tag": "v1.13",
