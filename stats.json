@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798365463080,
+  "generatedAt": 1798379566131,
   "owner": "soufazri-wq",
   "grandTotal": 556,
   "repos": [
@@ -333,9 +333,13 @@
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
       "total": 34,
-      "latestTag": "v1.15",
-      "latestCount": 3,
+      "latestTag": "v1.16",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v1.16",
+          "downloads": 0
+        },
         {
           "tag": "v1.15",
           "downloads": 3
