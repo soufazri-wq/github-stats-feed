@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798393661668,
+  "generatedAt": 1798394285896,
   "owner": "soufazri-wq",
   "grandTotal": 559,
   "repos": [
@@ -384,6 +384,19 @@
         {
           "tag": "v2.3",
           "downloads": 7
+        }
+      ]
+    },
+    {
+      "slug": "wallpapers",
+      "name": "wallpapers",
+      "total": 0,
+      "latestTag": "v1.3",
+      "latestCount": 0,
+      "releases": [
+        {
+          "tag": "v1.3",
+          "downloads": 0
         }
       ]
     }
