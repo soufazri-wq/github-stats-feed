@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798398156710,
+  "generatedAt": 1798399357619,
   "owner": "soufazri-wq",
-  "grandTotal": 574,
+  "grandTotal": 576,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 135,
+      "total": 136,
       "latestTag": "v1.34",
-      "latestCount": 7,
+      "latestCount": 8,
       "releases": [
         {
           "tag": "v1.34",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v1.33",
@@ -250,13 +250,13 @@
     {
       "slug": "mosque-prayer-times-tv",
       "name": "مواقيت المسجد",
-      "total": 55,
+      "total": 56,
       "latestTag": "v3.18",
-      "latestCount": 4,
+      "latestCount": 5,
       "releases": [
         {
           "tag": "v3.18",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v3.17",
