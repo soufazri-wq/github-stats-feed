@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798452154857,
+  "generatedAt": 1798453654826,
   "owner": "soufazri-wq",
   "grandTotal": 588,
   "repos": [
@@ -391,9 +391,13 @@
       "slug": "wallpapers",
       "name": "خلفياتي",
       "total": 15,
-      "latestTag": "v1.3",
-      "latestCount": 15,
+      "latestTag": "v1.4",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v1.4",
+          "downloads": 0
+        },
         {
           "tag": "v1.3",
           "downloads": 15
