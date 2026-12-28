@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798440765967,
+  "generatedAt": 1798447870550,
   "owner": "soufazri-wq",
-  "grandTotal": 583,
+  "grandTotal": 584,
   "repos": [
     {
       "slug": "prayer-times",
@@ -99,7 +99,7 @@
     {
       "slug": "mushaf-android",
       "name": "المصحف الشريف — رواية حفص",
-      "total": 101,
+      "total": 102,
       "latestTag": "v1.1.2",
       "latestCount": 15,
       "releases": [
@@ -149,7 +149,7 @@
         },
         {
           "tag": "v1.0.1",
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v1.0.0",
