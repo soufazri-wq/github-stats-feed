@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798454749961,
+  "generatedAt": 1798454865491,
   "owner": "soufazri-wq",
-  "grandTotal": 592,
+  "grandTotal": 594,
   "repos": [
     {
       "slug": "prayer-times",
@@ -363,6 +363,27 @@
       ]
     },
     {
+      "slug": "wallpapers",
+      "name": "خلفياتي",
+      "total": 21,
+      "latestTag": "v1.5",
+      "latestCount": 2,
+      "releases": [
+        {
+          "tag": "v1.5",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.4",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.3",
+          "downloads": 16
+        }
+      ]
+    },
+    {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
       "total": 19,
@@ -384,27 +405,6 @@
         {
           "tag": "v2.3",
           "downloads": 7
-        }
-      ]
-    },
-    {
-      "slug": "wallpapers",
-      "name": "خلفياتي",
-      "total": 19,
-      "latestTag": "v1.5",
-      "latestCount": 0,
-      "releases": [
-        {
-          "tag": "v1.5",
-          "downloads": 0
-        },
-        {
-          "tag": "v1.4",
-          "downloads": 3
-        },
-        {
-          "tag": "v1.3",
-          "downloads": 16
         }
       ]
     }
