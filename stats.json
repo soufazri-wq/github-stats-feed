@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798454263785,
+  "generatedAt": 1798454749961,
   "owner": "soufazri-wq",
-  "grandTotal": 590,
+  "grandTotal": 592,
   "repos": [
     {
       "slug": "prayer-times",
@@ -390,7 +390,7 @@
     {
       "slug": "wallpapers",
       "name": "خلفياتي",
-      "total": 17,
+      "total": 19,
       "latestTag": "v1.5",
       "latestCount": 0,
       "releases": [
@@ -400,7 +400,7 @@
         },
         {
           "tag": "v1.4",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "tag": "v1.3",
