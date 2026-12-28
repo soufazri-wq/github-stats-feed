@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798399357619,
+  "generatedAt": 1798440765967,
   "owner": "soufazri-wq",
-  "grandTotal": 576,
+  "grandTotal": 583,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 136,
+      "total": 137,
       "latestTag": "v1.34",
-      "latestCount": 8,
+      "latestCount": 9,
       "releases": [
         {
           "tag": "v1.34",
-          "downloads": 8
+          "downloads": 9
         },
         {
           "tag": "v1.33",
@@ -160,13 +160,13 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 91,
+      "total": 92,
       "latestTag": "v1.2.1",
-      "latestCount": 12,
+      "latestCount": 13,
       "releases": [
         {
           "tag": "v1.2.1",
-          "downloads": 12
+          "downloads": 13
         },
         {
           "tag": "v1.2.0",
@@ -250,13 +250,13 @@
     {
       "slug": "mosque-prayer-times-tv",
       "name": "مواقيت المسجد",
-      "total": 56,
+      "total": 57,
       "latestTag": "v3.18",
-      "latestCount": 5,
+      "latestCount": 6,
       "releases": [
         {
           "tag": "v3.18",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "tag": "v3.17",
@@ -307,13 +307,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 39,
+      "total": 40,
       "latestTag": "v2.7",
-      "latestCount": 7,
+      "latestCount": 8,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v2.6",
@@ -332,13 +332,13 @@
     {
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
-      "total": 37,
+      "total": 38,
       "latestTag": "v1.16",
-      "latestCount": 3,
+      "latestCount": 4,
       "releases": [
         {
           "tag": "v1.16",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v1.15",
@@ -365,13 +365,13 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 18,
+      "total": 19,
       "latestTag": "v2.6",
-      "latestCount": 2,
+      "latestCount": 3,
       "releases": [
         {
           "tag": "v2.6",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "v2.5",
@@ -390,13 +390,13 @@
     {
       "slug": "wallpapers",
       "name": "خلفياتي",
-      "total": 14,
+      "total": 15,
       "latestTag": "v1.3",
-      "latestCount": 14,
+      "latestCount": 15,
       "releases": [
         {
           "tag": "v1.3",
-          "downloads": 14
+          "downloads": 15
         }
       ]
     }
