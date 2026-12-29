@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798526266958,
+  "generatedAt": 1798530157466,
   "owner": "soufazri-wq",
-  "grandTotal": 631,
+  "grandTotal": 632,
   "repos": [
     {
       "slug": "prayer-times",
@@ -363,6 +363,27 @@
       ]
     },
     {
+      "slug": "arabic-levels",
+      "name": "تعلّم العربية بالمستويات",
+      "total": 24,
+      "latestTag": "v1.5",
+      "latestCount": 16,
+      "releases": [
+        {
+          "tag": "v1.5",
+          "downloads": 16
+        },
+        {
+          "tag": "v1.4",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.3",
+          "downloads": 3
+        }
+      ]
+    },
+    {
       "slug": "wallpapers",
       "name": "خلفياتي",
       "total": 24,
@@ -380,27 +401,6 @@
         {
           "tag": "v1.3",
           "downloads": 16
-        }
-      ]
-    },
-    {
-      "slug": "arabic-levels",
-      "name": "تعلّم العربية بالمستويات",
-      "total": 23,
-      "latestTag": "v1.5",
-      "latestCount": 15,
-      "releases": [
-        {
-          "tag": "v1.5",
-          "downloads": 15
-        },
-        {
-          "tag": "v1.4",
-          "downloads": 5
-        },
-        {
-          "tag": "v1.3",
-          "downloads": 3
         }
       ]
     },
