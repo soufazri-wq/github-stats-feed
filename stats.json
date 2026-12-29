@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798519988160,
+  "generatedAt": 1798520271201,
   "owner": "soufazri-wq",
-  "grandTotal": 619,
+  "grandTotal": 628,
   "repos": [
     {
       "slug": "prayer-times",
@@ -384,6 +384,27 @@
       ]
     },
     {
+      "slug": "arabic-levels",
+      "name": "تعلّم العربية بالمستويات",
+      "total": 21,
+      "latestTag": "v1.5",
+      "latestCount": 13,
+      "releases": [
+        {
+          "tag": "v1.5",
+          "downloads": 13
+        },
+        {
+          "tag": "v1.4",
+          "downloads": 5
+        },
+        {
+          "tag": "v1.3",
+          "downloads": 3
+        }
+      ]
+    },
+    {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
       "total": 19,
@@ -405,27 +426,6 @@
         {
           "tag": "v2.3",
           "downloads": 7
-        }
-      ]
-    },
-    {
-      "slug": "arabic-levels",
-      "name": "تعلّم العربية بالمستويات",
-      "total": 12,
-      "latestTag": "v1.5",
-      "latestCount": 4,
-      "releases": [
-        {
-          "tag": "v1.5",
-          "downloads": 4
-        },
-        {
-          "tag": "v1.4",
-          "downloads": 5
-        },
-        {
-          "tag": "v1.3",
-          "downloads": 3
         }
       ]
     }
