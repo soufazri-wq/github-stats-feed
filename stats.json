@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798518156977,
+  "generatedAt": 1798518770068,
   "owner": "soufazri-wq",
   "grandTotal": 610,
   "repos": [
@@ -412,9 +412,13 @@
       "slug": "arabic-levels",
       "name": "تعلّم العربية بالمستويات",
       "total": 3,
-      "latestTag": "v1.3",
-      "latestCount": 3,
+      "latestTag": "v1.4",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v1.4",
+          "downloads": 0
+        },
         {
           "tag": "v1.3",
           "downloads": 3
