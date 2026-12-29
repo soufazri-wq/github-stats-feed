@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798547554419,
+  "generatedAt": 1798547852822,
   "owner": "soufazri-wq",
-  "grandTotal": 635,
+  "grandTotal": 636,
   "repos": [
     {
       "slug": "prayer-times",
@@ -160,7 +160,7 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 96,
+      "total": 97,
       "latestTag": "v1.2.1",
       "latestCount": 15,
       "releases": [
@@ -170,7 +170,7 @@
         },
         {
           "tag": "v1.2.0",
-          "downloads": 36
+          "downloads": 37
         },
         {
           "tag": "v1.1.8-hifz24",
