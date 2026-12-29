@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798500177235,
+  "generatedAt": 1798517274260,
   "owner": "soufazri-wq",
   "grandTotal": 607,
   "repos": [
@@ -405,6 +405,19 @@
         {
           "tag": "v2.3",
           "downloads": 7
+        }
+      ]
+    },
+    {
+      "slug": "arabic-levels",
+      "name": "arabic-levels",
+      "total": 0,
+      "latestTag": "v1.3",
+      "latestCount": 0,
+      "releases": [
+        {
+          "tag": "v1.3",
+          "downloads": 0
         }
       ]
     }
