@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798662761298,
+  "generatedAt": 1798662886598,
   "owner": "soufazri-wq",
   "grandTotal": 652,
   "repos": [
@@ -431,7 +431,7 @@
     },
     {
       "slug": "functions-calculator",
-      "name": "functions-calculator",
+      "name": "حاسبة الدوال",
       "total": 0,
       "latestTag": "v1.2",
       "latestCount": 0,
