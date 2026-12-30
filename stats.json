@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798642055433,
+  "generatedAt": 1798642355714,
   "owner": "soufazri-wq",
-  "grandTotal": 642,
+  "grandTotal": 648,
   "repos": [
     {
       "slug": "prayer-times",
@@ -307,13 +307,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 43,
+      "total": 44,
       "latestTag": "v2.7",
-      "latestCount": 11,
+      "latestCount": 12,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "tag": "v2.6",
@@ -332,13 +332,13 @@
     {
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
-      "total": 38,
+      "total": 39,
       "latestTag": "v1.16",
-      "latestCount": 4,
+      "latestCount": 5,
       "releases": [
         {
           "tag": "v1.16",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v1.15",
@@ -365,13 +365,13 @@
     {
       "slug": "arabic-levels",
       "name": "تعلّم العربية بالمستويات",
-      "total": 25,
+      "total": 27,
       "latestTag": "v1.5",
-      "latestCount": 17,
+      "latestCount": 19,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 17
+          "downloads": 19
         },
         {
           "tag": "v1.4",
@@ -386,13 +386,13 @@
     {
       "slug": "wallpapers",
       "name": "خلفياتي",
-      "total": 24,
+      "total": 25,
       "latestTag": "v1.5",
-      "latestCount": 5,
+      "latestCount": 6,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "tag": "v1.4",
@@ -407,13 +407,13 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 19,
+      "total": 20,
       "latestTag": "v2.6",
-      "latestCount": 3,
+      "latestCount": 4,
       "releases": [
         {
           "tag": "v2.6",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v2.5",
