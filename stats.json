@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798547852822,
+  "generatedAt": 1798603955522,
   "owner": "soufazri-wq",
-  "grandTotal": 636,
+  "grandTotal": 637,
   "repos": [
     {
       "slug": "prayer-times",
@@ -307,13 +307,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 41,
+      "total": 42,
       "latestTag": "v2.7",
-      "latestCount": 9,
+      "latestCount": 10,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 9
+          "downloads": 10
         },
         {
           "tag": "v2.6",
