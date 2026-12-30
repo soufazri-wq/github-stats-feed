@@ -15,6 +15,9 @@ NAMES = {
     "mushaf-warsh-android": "المصحف الشريف — رواية ورش",
     "mushaf-android": "المصحف الشريف — رواية حفص",
     "mosque-prayer-times-tv": "مواقيت المسجد",
+    "wallpapers": "خلفياتي",
+    "arabic-levels": "تعلّم العربية بالمستويات",
+    "functions-calculator": "حاسبة الدوال",
 }
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
