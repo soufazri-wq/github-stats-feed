@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798662886598,
+  "generatedAt": 1798663670077,
   "owner": "soufazri-wq",
-  "grandTotal": 652,
+  "grandTotal": 654,
   "repos": [
     {
       "slug": "prayer-times",
@@ -432,13 +432,13 @@
     {
       "slug": "functions-calculator",
       "name": "حاسبة الدوال",
-      "total": 0,
+      "total": 2,
       "latestTag": "v1.2",
-      "latestCount": 0,
+      "latestCount": 2,
       "releases": [
         {
           "tag": "v1.2",
-          "downloads": 0
+          "downloads": 2
         }
       ]
     }
