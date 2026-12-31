@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798733298768,
+  "generatedAt": 1798734126233,
   "owner": "soufazri-wq",
-  "grandTotal": 667,
+  "grandTotal": 669,
   "repos": [
     {
       "slug": "prayer-times",
@@ -99,13 +99,13 @@
     {
       "slug": "mushaf-android",
       "name": "المصحف الشريف — رواية حفص",
-      "total": 102,
+      "total": 103,
       "latestTag": "v1.1.2",
-      "latestCount": 15,
+      "latestCount": 16,
       "releases": [
         {
           "tag": "v1.1.2",
-          "downloads": 15
+          "downloads": 16
         },
         {
           "tag": "v1.1.1",
@@ -432,13 +432,13 @@
     {
       "slug": "cheque-postal",
       "name": "تعبئة الصك البريدي",
-      "total": 8,
+      "total": 9,
       "latestTag": "v2.7",
-      "latestCount": 0,
+      "latestCount": 1,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "v2.0",
