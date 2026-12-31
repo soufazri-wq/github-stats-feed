@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798734126233,
+  "generatedAt": 1798734385900,
   "owner": "soufazri-wq",
-  "grandTotal": 669,
+  "grandTotal": 671,
   "repos": [
     {
       "slug": "prayer-times",
@@ -432,13 +432,13 @@
     {
       "slug": "cheque-postal",
       "name": "تعبئة الصك البريدي",
-      "total": 9,
+      "total": 11,
       "latestTag": "v2.7",
-      "latestCount": 1,
+      "latestCount": 3,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "tag": "v2.0",
