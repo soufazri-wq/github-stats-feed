@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798755030482,
+  "generatedAt": 1798756470171,
   "owner": "soufazri-wq",
-  "grandTotal": 685,
+  "grandTotal": 691,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 153,
+      "total": 154,
       "latestTag": "v1.34",
-      "latestCount": 25,
+      "latestCount": 26,
       "releases": [
         {
           "tag": "v1.34",
-          "downloads": 25
+          "downloads": 26
         },
         {
           "tag": "v1.33",
@@ -332,13 +332,13 @@
     {
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
-      "total": 41,
+      "total": 42,
       "latestTag": "v1.16",
-      "latestCount": 7,
+      "latestCount": 8,
       "releases": [
         {
           "tag": "v1.16",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "tag": "v1.15",
@@ -432,13 +432,13 @@
     {
       "slug": "cheque-postal",
       "name": "تعبئة الصك البريدي",
-      "total": 12,
+      "total": 14,
       "latestTag": "v2.7",
-      "latestCount": 4,
+      "latestCount": 6,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "tag": "v2.0",
@@ -449,13 +449,13 @@
     {
       "slug": "functions-calculator",
       "name": "حاسبة الدوال",
-      "total": 7,
+      "total": 9,
       "latestTag": "v1.2",
-      "latestCount": 7,
+      "latestCount": 9,
       "releases": [
         {
           "tag": "v1.2",
-          "downloads": 7
+          "downloads": 9
         }
       ]
     }
