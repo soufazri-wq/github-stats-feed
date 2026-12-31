@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798745419878,
+  "generatedAt": 1798749237229,
   "owner": "soufazri-wq",
-  "grandTotal": 672,
+  "grandTotal": 675,
   "repos": [
     {
       "slug": "prayer-times",
@@ -97,6 +97,47 @@
       ]
     },
     {
+      "slug": "mushaf-hifz",
+      "name": "المصحف الشريف + اختبار الحفظ",
+      "total": 105,
+      "latestTag": "v1.2.1",
+      "latestCount": 15,
+      "releases": [
+        {
+          "tag": "v1.2.1",
+          "downloads": 15
+        },
+        {
+          "tag": "v1.2.0",
+          "downloads": 45
+        },
+        {
+          "tag": "v1.1.8-hifz24",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.1.8-hifz23",
+          "downloads": 3
+        },
+        {
+          "tag": "v1.1.8-hifz22",
+          "downloads": 19
+        },
+        {
+          "tag": "v1.1.8-hifz21",
+          "downloads": 4
+        },
+        {
+          "tag": "v1.1.8-hifz20",
+          "downloads": 2
+        },
+        {
+          "tag": "v1.1.8-hifz19",
+          "downloads": 13
+        }
+      ]
+    },
+    {
       "slug": "mushaf-android",
       "name": "المصحف الشريف — رواية حفص",
       "total": 103,
@@ -154,47 +195,6 @@
         {
           "tag": "v1.0.0",
           "downloads": 7
-        }
-      ]
-    },
-    {
-      "slug": "mushaf-hifz",
-      "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 102,
-      "latestTag": "v1.2.1",
-      "latestCount": 15,
-      "releases": [
-        {
-          "tag": "v1.2.1",
-          "downloads": 15
-        },
-        {
-          "tag": "v1.2.0",
-          "downloads": 42
-        },
-        {
-          "tag": "v1.1.8-hifz24",
-          "downloads": 4
-        },
-        {
-          "tag": "v1.1.8-hifz23",
-          "downloads": 3
-        },
-        {
-          "tag": "v1.1.8-hifz22",
-          "downloads": 19
-        },
-        {
-          "tag": "v1.1.8-hifz21",
-          "downloads": 4
-        },
-        {
-          "tag": "v1.1.8-hifz20",
-          "downloads": 2
-        },
-        {
-          "tag": "v1.1.8-hifz19",
-          "downloads": 13
         }
       ]
     },
