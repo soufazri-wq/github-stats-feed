@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1798749237229,
+  "generatedAt": 1798755030482,
   "owner": "soufazri-wq",
-  "grandTotal": 675,
+  "grandTotal": 685,
   "repos": [
     {
       "slug": "prayer-times",
       "name": "مواقيت الصلاة",
-      "total": 152,
+      "total": 153,
       "latestTag": "v1.34",
-      "latestCount": 24,
+      "latestCount": 25,
       "releases": [
         {
           "tag": "v1.34",
-          "downloads": 24
+          "downloads": 25
         },
         {
           "tag": "v1.33",
@@ -99,13 +99,13 @@
     {
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
-      "total": 105,
+      "total": 106,
       "latestTag": "v1.2.1",
-      "latestCount": 15,
+      "latestCount": 16,
       "releases": [
         {
           "tag": "v1.2.1",
-          "downloads": 15
+          "downloads": 16
         },
         {
           "tag": "v1.2.0",
@@ -250,13 +250,13 @@
     {
       "slug": "mosque-prayer-times-tv",
       "name": "مواقيت المسجد",
-      "total": 57,
+      "total": 58,
       "latestTag": "v3.18",
-      "latestCount": 6,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v3.18",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v3.17",
@@ -307,13 +307,13 @@
     {
       "slug": "salati-kids",
       "name": "صلاتي",
-      "total": 45,
+      "total": 46,
       "latestTag": "v2.7",
-      "latestCount": 13,
+      "latestCount": 14,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 13
+          "downloads": 14
         },
         {
           "tag": "v2.6",
@@ -332,13 +332,13 @@
     {
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
-      "total": 40,
+      "total": 41,
       "latestTag": "v1.16",
-      "latestCount": 6,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v1.16",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v1.15",
@@ -365,13 +365,13 @@
     {
       "slug": "arabic-levels",
       "name": "تعلّم العربية بالمستويات",
-      "total": 27,
+      "total": 28,
       "latestTag": "v1.5",
-      "latestCount": 19,
+      "latestCount": 20,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 19
+          "downloads": 20
         },
         {
           "tag": "v1.4",
@@ -386,13 +386,13 @@
     {
       "slug": "wallpapers",
       "name": "خلفياتي",
-      "total": 25,
+      "total": 26,
       "latestTag": "v1.5",
-      "latestCount": 6,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "tag": "v1.4",
@@ -407,13 +407,13 @@
     {
       "slug": "certificate-maker",
       "name": "صانع الشهادات",
-      "total": 20,
+      "total": 21,
       "latestTag": "v2.6",
-      "latestCount": 4,
+      "latestCount": 5,
       "releases": [
         {
           "tag": "v2.6",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "v2.5",
@@ -432,13 +432,13 @@
     {
       "slug": "cheque-postal",
       "name": "تعبئة الصك البريدي",
-      "total": 11,
+      "total": 12,
       "latestTag": "v2.7",
-      "latestCount": 3,
+      "latestCount": 4,
       "releases": [
         {
           "tag": "v2.7",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "tag": "v2.0",
@@ -449,13 +449,13 @@
     {
       "slug": "functions-calculator",
       "name": "حاسبة الدوال",
-      "total": 6,
+      "total": 7,
       "latestTag": "v1.2",
-      "latestCount": 6,
+      "latestCount": 7,
       "releases": [
         {
           "tag": "v1.2",
-          "downloads": 6
+          "downloads": 7
         }
       ]
     }
