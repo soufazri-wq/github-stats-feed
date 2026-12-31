@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798693588801,
+  "generatedAt": 1798697427183,
   "owner": "soufazri-wq",
-  "grandTotal": 663,
+  "grandTotal": 665,
   "repos": [
     {
       "slug": "prayer-times",
@@ -432,26 +432,26 @@
     {
       "slug": "cheque-postal",
       "name": "تعبئة الصك البريدي",
-      "total": 7,
+      "total": 8,
       "latestTag": "v2.0",
-      "latestCount": 7,
+      "latestCount": 8,
       "releases": [
         {
           "tag": "v2.0",
-          "downloads": 7
+          "downloads": 8
         }
       ]
     },
     {
       "slug": "functions-calculator",
       "name": "حاسبة الدوال",
-      "total": 4,
+      "total": 5,
       "latestTag": "v1.2",
-      "latestCount": 4,
+      "latestCount": 5,
       "releases": [
         {
           "tag": "v1.2",
-          "downloads": 4
+          "downloads": 5
         }
       ]
     }
