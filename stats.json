@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798676798501,
+  "generatedAt": 1798691987149,
   "owner": "soufazri-wq",
   "grandTotal": 656,
   "repos": [
@@ -439,6 +439,19 @@
         {
           "tag": "v1.2",
           "downloads": 4
+        }
+      ]
+    },
+    {
+      "slug": "cheque-postal",
+      "name": "تعبئة الصك البريدي",
+      "total": 0,
+      "latestTag": "v2.0",
+      "latestCount": 0,
+      "releases": [
+        {
+          "tag": "v2.0",
+          "downloads": 0
         }
       ]
     }
