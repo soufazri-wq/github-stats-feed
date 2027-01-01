@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798840464070,
+  "generatedAt": 1798841420811,
   "owner": "soufazri-wq",
-  "grandTotal": 712,
+  "grandTotal": 727,
   "repos": [
     {
       "slug": "prayer-times",
@@ -250,13 +250,13 @@
     {
       "slug": "mosque-prayer-times-tv",
       "name": "مواقيت المسجد",
-      "total": 61,
+      "total": 65,
       "latestTag": "v3.18",
-      "latestCount": 10,
+      "latestCount": 14,
       "releases": [
         {
           "tag": "v3.18",
-          "downloads": 10
+          "downloads": 14
         },
         {
           "tag": "v3.17",
@@ -332,13 +332,13 @@
     {
       "slug": "maktabati-islamiya",
       "name": "مكتبتي الإسلامية",
-      "total": 42,
+      "total": 44,
       "latestTag": "v1.16",
-      "latestCount": 8,
+      "latestCount": 10,
       "releases": [
         {
           "tag": "v1.16",
-          "downloads": 8
+          "downloads": 10
         },
         {
           "tag": "v1.15",
@@ -365,13 +365,13 @@
     {
       "slug": "arabic-levels",
       "name": "تعلّم العربية بالمستويات",
-      "total": 35,
+      "total": 39,
       "latestTag": "v1.5",
-      "latestCount": 27,
+      "latestCount": 31,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 27
+          "downloads": 31
         },
         {
           "tag": "v1.4",
@@ -386,13 +386,13 @@
     {
       "slug": "wallpapers",
       "name": "خلفياتي",
-      "total": 26,
+      "total": 29,
       "latestTag": "v1.5",
-      "latestCount": 7,
+      "latestCount": 10,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 7
+          "downloads": 10
         },
         {
           "tag": "v1.4",
@@ -449,13 +449,13 @@
     {
       "slug": "functions-calculator",
       "name": "حاسبة الدوال",
-      "total": 10,
+      "total": 12,
       "latestTag": "v1.2",
-      "latestCount": 10,
+      "latestCount": 12,
       "releases": [
         {
           "tag": "v1.2",
-          "downloads": 10
+          "downloads": 12
         }
       ]
     }
