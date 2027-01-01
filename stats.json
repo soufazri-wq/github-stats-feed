@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1798834258952,
+  "generatedAt": 1798834702008,
   "owner": "soufazri-wq",
-  "grandTotal": 710,
+  "grandTotal": 711,
   "repos": [
     {
       "slug": "prayer-times",
@@ -365,13 +365,13 @@
     {
       "slug": "arabic-levels",
       "name": "تعلّم العربية بالمستويات",
-      "total": 33,
+      "total": 34,
       "latestTag": "v1.5",
-      "latestCount": 25,
+      "latestCount": 26,
       "releases": [
         {
           "tag": "v1.5",
-          "downloads": 25
+          "downloads": 26
         },
         {
           "tag": "v1.4",
