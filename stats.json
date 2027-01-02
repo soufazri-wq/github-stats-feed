@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798891331440,
+  "generatedAt": 1798892783447,
   "owner": "soufazri-wq",
   "grandTotal": 747,
   "repos": [
@@ -100,9 +100,13 @@
       "slug": "mushaf-hifz",
       "name": "المصحف الشريف + اختبار الحفظ",
       "total": 126,
-      "latestTag": "v1.2.3",
-      "latestCount": 2,
+      "latestTag": "v1.2.4",
+      "latestCount": 0,
       "releases": [
+        {
+          "tag": "v1.2.4",
+          "downloads": 0
+        },
         {
           "tag": "v1.2.3",
           "downloads": 2
